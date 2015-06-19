@@ -1,5 +1,3 @@
-#Installing
-
 ## libbtstream and BTStreamSrc
 
 Both libbtstream and BTStreamSrc can be compiled and installed with GNU Autotools. First, you will need to install `Automake` and `Autoconf`. On popular Linux distributions like Ubuntu, Fedora and Debian, these can be installed through the package `build-essential`.
