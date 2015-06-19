@@ -1,3 +1,4 @@
+#Usage
 ## libbtstream
 
 The `btstream::BTStream` class defines `libbtstream`'s API. It's description can be found at `libbtstream`'s [Doxygen documentation](https://rawgit.com/gabrielgmendonca/btstream/master/libbtstream/doc/html/classbtstream_1_1_b_t_stream.html).
